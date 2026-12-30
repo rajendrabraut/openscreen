@@ -18,25 +18,25 @@
 		"check:backgrounds": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-backgrounds.mjs"
 	},
 	"dependencies": {
-		"@docusaurus/core": "~3.10.1",
-		"@docusaurus/faster": "~3.10.1",
-		"@docusaurus/preset-classic": "~3.10.1",
-		"@docusaurus/theme-common": "~3.10.1",
-		"@docusaurus/utils-common": "~3.10.1",
-		"@mdx-js/react": "^3.1.0",
+		"@docusaurus/core": "~3.10.2",
+		"@docusaurus/faster": "~3.10.2",
+		"@docusaurus/preset-classic": "~3.10.2",
+		"@docusaurus/theme-common": "~3.10.2",
+		"@docusaurus/utils-common": "~3.10.2",
+		"@mdx-js/react": "^3.2.0",
 		"clsx": "^2.1.1",
-		"lucide-react": "^1.23.0",
-		"posthog-js": "~1.435.1",
+		"lucide-react": "^1.97.0",
+		"posthog-js": "~1.467.18",
 		"prism-react-renderer": "^2.4.1",
 		"react": "^18.3.1",
 		"react-dom": "^18.3.1"
 	},
 	"devDependencies": {
-		"@docusaurus/module-type-aliases": "~3.10.1",
-		"@docusaurus/tsconfig": "~3.10.1",
-		"@docusaurus/types": "~3.10.1",
-		"sharp": "^0.35.4",
-		"typescript": "~5.6.2"
+		"@docusaurus/module-type-aliases": "~3.10.2",
+		"@docusaurus/tsconfig": "~3.10.2",
+		"@docusaurus/types": "~3.10.2",
+		"sharp": "^0.35.6",
+		"typescript": "~5.9.3"
 	},
 	"browserslist": {
 		"production": [
